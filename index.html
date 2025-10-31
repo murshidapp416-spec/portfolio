@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Murshida | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 24px;
+      color: #00fff5;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00fff5;
+    }
+
+    /* Hero */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #ccc;
+      max-width: 600px;
+    }
+
+    .btn {
+      background: #00fff5;
+      color: #000;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 5px;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 16px;
+    }
+
+    .btn:hover {
+      background: #00bcd4;
+    }
+
+    /* About */
+    #about {
+      padding: 80px 20px;
+      background: rgba(255, 255, 255, 0.03);
+      text-align: center;
+    }
+
+    #about h2 {
+      margin-bottom: 20px;
+      color: #00fff5;
+    }
+
+    #about p {
+      color: #ccc;
+      max-width: 700px;
+      margin: auto;
+      font-size: 16px;
+    }
+
+    #about img {
+      margin-top: 30px;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #00fff5;
+    }
+
+    /* Projects */
+    #projects {
+      padding: 80px 20px;
+    }
+
+    #projects h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #00fff5;
+    }
+
+    .project-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .project {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .project:hover {
+      transform: translateY(-5px);
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .project img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .project h3 {
+      color: #00fff5;
+      margin-top: 10px;
+      margin-bottom: 5px;
+    }
+
+    .project p {
+      color: #ccc;
+    }
+
+    /* Contact */
+    #contact {
+      padding: 80px 20px;
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    #contact h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #00fff5;
+    }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input,
+    textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-size: 16px;
+      resize: none;
+    }
+
+    button {
+      background: #00fff5;
+      color: #000;
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #00bcd4;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      color: #ccc;
+    }
+
+    /* --- Responsive Design --- */
+    @media (max-width: 900px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 20px;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .hero h2 {
+        font-size: 32px;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      #about p {
+        font-size: 15px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 70px 15px;
+      }
+
+      .hero h2 {
+        font-size: 26px;
+      }
+
+      .btn {
+        padding: 10px 25px;
+        font-size: 15px;
+      }
+
+      #about img {
+        width: 150px;
+        height: 150px;
+      }
+
+      .project {
+        width: 90%;
+      }
+
+      input,
+      textarea,
+      button {
+        font-size: 15px;
+      }
+
+      footer {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Murshida</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <h2>Hi, I'm <span style="color:#00fff5;">Murshida</span></h2>
+    <p>I’m a passionate Web Developer focused on creating beautiful, user-friendly websites using HTML, CSS, and JavaScript.</p>
+    <button class="btn" onclick="scrollToSection('projects')">See My Work</button>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm a front-end developer who loves turning creative ideas into modern, responsive websites. I focus on clean code, accessibility, and great user experiences.</p>
+    <img src="https://media.licdn.com/dms/image/v2/D4D03AQERinXiLApueA/profile-displayphoto-crop_800_800/B4DZnHlDfmHsAM-/0/1759990007477?e=1763596800&v=beta&t=BkXuw-9sIys1E6QoC_t7pczjGZ5Ms17B-Bv0YpC02rk" alt="Murshida">
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-container">
+      <div class="project">
+        <img src="Screenshot 2025-10-31 111029.png" alt="Project Screenshot" />
+        <h3>Sample Project</h3>
+        <p>A demo project showcasing responsive design and creative layout.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Murshida | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      alert('Thank you, ' + name + '! Your message has been sent.');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
